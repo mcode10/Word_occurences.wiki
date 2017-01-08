@@ -1,0 +1,1 @@
+Welcome to the Word_occurences wiki! The program we are working on is a Python program that counts the occurrences of words in text.
