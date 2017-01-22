@@ -1,1 +1,1 @@
-Welcome to the Word_occurences wiki! The program we are working on is a Python program that counts the occurrences of words in text. The master branch is what you need to clone. The analyze branch is not working very well.
+Welcome to the Word_occurences wiki! The program we are working on is a Python program that counts the occurrences of words in text. The master branch is what you need to clone. The analyze branch is not working very well. If you have any suggestions for our code, please post them as an issue under the label suggestion.
