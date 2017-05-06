@@ -1,0 +1,1 @@
+1.0- The current version. First fully functional, clean, version of Word Occurrences.
